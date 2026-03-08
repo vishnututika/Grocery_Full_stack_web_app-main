@@ -77,16 +77,6 @@ This project is licensed under the **MIT License**. Feel free to use, modify, an
 
 ---
 
-## 📨 **Contact**
-
-For any questions, feedback, or collaboration opportunities, feel free to reach out:
-
-- **Prabhat Kumar**  
-  - LinkedIn: [Prabhat Kumar](https://www.linkedin.com/in/prabhat-kumar-1260a5259)  
-  - Email: [prabhatsharma84226@gmail.com](mailto:prabhatsharma84226@gmail.com)  
-
----
-
 ## 🌟 **Acknowledgments**
 
 Special thanks to the developers of Flask, SQLite, and Render for providing the tools that made this project possible. The **Grocery Full-Stack Web App** is a testament to the power of modern web development tools in creating seamless, user-friendly applications.
